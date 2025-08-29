@@ -1,0 +1,618 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true"/>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QComboBox" name="wybierz_kolor">
+    <property name="geometry">
+     <rect>
+      <x>400</x>
+      <y>30</y>
+      <width>101</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <item>
+     <property name="text">
+      <string>czerwony</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>żółty</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>zielony</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>niebieski</string>
+     </property>
+    </item>
+   </widget>
+   <widget class="QFontComboBox" name="wybierz_czcionke">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>30</y>
+      <width>231</width>
+      <height>22</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="podpis_kolor">
+    <property name="geometry">
+     <rect>
+      <x>400</x>
+      <y>10</y>
+      <width>101</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Kolor wypełnienia</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="podpis_czcionka">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>10</y>
+      <width>55</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Czcionka</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="podpis_szerokosc">
+    <property name="geometry">
+     <rect>
+      <x>520</x>
+      <y>10</y>
+      <width>71</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Szerokosc</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="szerokosc">
+    <property name="geometry">
+     <rect>
+      <x>520</x>
+      <y>30</y>
+      <width>61</width>
+      <height>22</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="rysuj">
+    <property name="geometry">
+     <rect>
+      <x>680</x>
+      <y>10</y>
+      <width>93</width>
+      <height>28</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>rysuj</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="wyczysc">
+    <property name="geometry">
+     <rect>
+      <x>680</x>
+      <y>40</y>
+      <width>93</width>
+      <height>28</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>wyczyść</string>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="info">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>80</y>
+      <width>141</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <item>
+     <property name="text">
+      <string>Pablo Picasso</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Frida Kahlo</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Claude Monet</string>
+     </property>
+    </item>
+   </widget>
+   <widget class="QLabel" name="wybierz_info">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>60</y>
+      <width>131</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Wybierz informacje:</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="podaj_malarza">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>110</y>
+      <width>171</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Wprowadź własne dane:</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="wpisz_malarza">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>130</y>
+      <width>141</width>
+      <height>22</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="dodaj">
+    <property name="geometry">
+     <rect>
+      <x>170</x>
+      <y>130</y>
+      <width>81</width>
+      <height>28</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>dodaj</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="podpis_dane">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>160</y>
+      <width>55</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Dane</string>
+    </property>
+   </widget>
+   <widget class="QTextEdit" name="dane">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>180</y>
+      <width>231</width>
+      <height>211</height>
+     </rect>
+    </property>
+    <property name="readOnly">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="podpis_ur">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>400</y>
+      <width>81</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Data urodzin:</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="podpis_sm">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>430</y>
+      <width>91</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Data śmierci:</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="podpis_zyl">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>460</y>
+      <width>101</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Żył/a lat/wiek:</string>
+    </property>
+   </widget>
+   <widget class="QDateEdit" name="data_ur">
+    <property name="geometry">
+     <rect>
+      <x>140</x>
+      <y>400</y>
+      <width>110</width>
+      <height>22</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QDateEdit" name="data_sm">
+    <property name="geometry">
+     <rect>
+      <x>140</x>
+      <y>430</y>
+      <width>110</width>
+      <height>22</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="oblicz">
+    <property name="geometry">
+     <rect>
+      <x>140</x>
+      <y>460</y>
+      <width>31</width>
+      <height>28</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>&gt;&gt;</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="wiek">
+    <property name="geometry">
+     <rect>
+      <x>190</x>
+      <y>460</y>
+      <width>61</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="readOnly">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="zapisz">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>510</y>
+      <width>101</width>
+      <height>28</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>zapisz .txt</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="wyczysc2">
+    <property name="geometry">
+     <rect>
+      <x>140</x>
+      <y>510</y>
+      <width>111</width>
+      <height>28</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>wyczyść</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="podpis_rysunek">
+    <property name="geometry">
+     <rect>
+      <x>480</x>
+      <y>90</y>
+      <width>91</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Rysunek</string>
+    </property>
+   </widget>
+   <widget class="QGraphicsView" name="graphicsView">
+    <property name="geometry">
+     <rect>
+      <x>280</x>
+      <y>110</y>
+      <width>491</width>
+      <height>401</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QCheckBox" name="zaznacz_podpis">
+    <property name="geometry">
+     <rect>
+      <x>280</x>
+      <y>520</y>
+      <width>81</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Autor</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="podpis">
+    <property name="geometry">
+     <rect>
+      <x>340</x>
+      <y>510</y>
+      <width>71</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Prazmo N.</string>
+    </property>
+   </widget>
+   <widget class="QGroupBox" name="motyw">
+    <property name="geometry">
+     <rect>
+      <x>270</x>
+      <y>10</y>
+      <width>121</width>
+      <height>91</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Motyw</string>
+    </property>
+    <widget class="QRadioButton" name="motyw1">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>20</y>
+       <width>111</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>impresjonizm</string>
+     </property>
+    </widget>
+    <widget class="QRadioButton" name="motyw2">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>40</y>
+       <width>95</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>barocco</string>
+     </property>
+    </widget>
+    <widget class="QRadioButton" name="motyw3">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>60</y>
+       <width>95</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>zwykły</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QLabel" name="podpis_wysokosc">
+    <property name="geometry">
+     <rect>
+      <x>600</x>
+      <y>10</y>
+      <width>61</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Wysokosc</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="wysokosc">
+    <property name="geometry">
+     <rect>
+      <x>600</x>
+      <y>30</y>
+      <width>61</width>
+      <height>22</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="zobacz">
+    <property name="geometry">
+     <rect>
+      <x>170</x>
+      <y>80</y>
+      <width>81</width>
+      <height>28</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>zobacz</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="podpis_obiekt">
+    <property name="geometry">
+     <rect>
+      <x>460</x>
+      <y>60</y>
+      <width>51</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Obiekt</string>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="obiekt">
+    <property name="geometry">
+     <rect>
+      <x>510</x>
+      <y>60</y>
+      <width>131</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <item>
+     <property name="text">
+      <string>koło</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>kwadrat</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>prostokąt</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>elipsa</string>
+     </property>
+    </item>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>26</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuNarz_dzia_rysowania">
+    <property name="title">
+     <string>Narzędzia rysowania</string>
+    </property>
+    <addaction name="actionPoka"/>
+    <addaction name="actionUkryj"/>
+   </widget>
+   <widget class="QMenu" name="menuRysunek">
+    <property name="title">
+     <string>Rysunek</string>
+    </property>
+    <addaction name="actionZapisz"/>
+   </widget>
+   <widget class="QMenu" name="menuMalarze">
+    <property name="title">
+     <string>Malarze</string>
+    </property>
+    <addaction name="actionKopiuj"/>
+    <addaction name="actionWytnij"/>
+    <addaction name="actionWklej"/>
+   </widget>
+   <widget class="QMenu" name="menuWyj_cie">
+    <property name="title">
+     <string>Wyjście</string>
+    </property>
+    <addaction name="actionZapisz_i_wyjd"/>
+    <addaction name="actionWyjd"/>
+   </widget>
+   <addaction name="menuNarz_dzia_rysowania"/>
+   <addaction name="menuRysunek"/>
+   <addaction name="menuMalarze"/>
+   <addaction name="menuWyj_cie"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionPoka">
+   <property name="text">
+    <string>Pokaż</string>
+   </property>
+  </action>
+  <action name="actionUkryj">
+   <property name="text">
+    <string>Ukryj</string>
+   </property>
+  </action>
+  <action name="actionZapisz">
+   <property name="text">
+    <string>Zapisz</string>
+   </property>
+  </action>
+  <action name="actionWyczy">
+   <property name="text">
+    <string>Wyczyść</string>
+   </property>
+  </action>
+  <action name="actionKopiuj">
+   <property name="text">
+    <string>Kopiuj</string>
+   </property>
+  </action>
+  <action name="actionWytnij">
+   <property name="text">
+    <string>Wytnij</string>
+   </property>
+  </action>
+  <action name="actionWklej">
+   <property name="text">
+    <string>Wklej</string>
+   </property>
+  </action>
+  <action name="actionZapisz_i_wyjd">
+   <property name="text">
+    <string>Zapisz i wyjdź</string>
+   </property>
+  </action>
+  <action name="actionWyjd">
+   <property name="text">
+    <string>Wyjdź</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

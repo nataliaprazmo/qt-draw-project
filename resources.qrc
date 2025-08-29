@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>txt/picasso.txt</file>
+        <file>txt/kahlo.txt</file>
+        <file>txt/monet.txt</file>
+    </qresource>
+</RCC>
